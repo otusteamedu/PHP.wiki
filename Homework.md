@@ -48,6 +48,18 @@ $ git push --set-upstream origin {username}/hw{num}-{x}
 
 ### 3. Создаем pull-request в вашу мастер-ветку и назначаем проверяющего
 
+1. Переходим на страничку https://github.com/otusteamedu/PHP/pulls и нажимаем **(1)**
+
+![Пример страницы](https://github.com/otusteamedu/PHP/blob/nnikitos95/homework-images/Opera%20Snapshot_2019-04-09_161224_github.com.png)
+
+2. Выбираем ветку **(1)**, куда хотим сделать реквест и ветку **(2)**, которую хотим залить, затем нажимаем **(3)**
+
+![Пример страницы](https://github.com/otusteamedu/PHP/blob/nnikitos95/homework-images/Opera%20Snapshot_2019-04-09_134101_github.com.png)
+
+3. Добавляем описание, если нужно. Назначаем проверяющего **(1)** и нажимаем **(2)** 
+
+![Пример страницы](https://github.com/otusteamedu/PHP/blob/nnikitos95/homework-images/Opera%20Snapshot_2019-04-09_134442_github.com.png)
+
 ---
 
 ### Пример
