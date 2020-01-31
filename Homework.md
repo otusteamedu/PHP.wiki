@@ -23,13 +23,13 @@ $ git checkout master
 Создаем свою мастер-ветку
 
 ```sh
-$ git checkout -b {username}/master
+$ git checkout -b {NLastname}/master
 ```
 
 Пушим вашу ветку в **git**
 
 ```sh
-$ git push --set-upstream origin {username}/master
+$ git push --set-upstream origin {NLastname}/master
 ```
 
 ### 2. Создаем ветку с номером домашки и номером задания
@@ -37,13 +37,13 @@ $ git push --set-upstream origin {username}/master
 Чекаут с вашей мастер-ветки:
 
 ```sh
-$ git checkout -b {username}/hw{num}-{x}
+$ git checkout -b {NLastname}/hw{num}-{x}
 ```
 
 После того, как выполнили дз, пушим
 
 ```sh
-$ git push --set-upstream origin {username}/hw{num}-{x}
+$ git push --set-upstream origin {NLastname}/hw{num}-{x}
 ```
 
 ### 3. Создаем pull-request в вашу мастер-ветку и назначаем проверяющего
@@ -66,23 +66,23 @@ $ git push --set-upstream origin {username}/hw{num}-{x}
 
 1. Создаем мастер-ветку
     ```sh
-    $ git checkout -b nnikitos95/master
+    $ git checkout -b Apryakhin/master
     ```
     
 2. Пушим вашу ветку в **git**
    
    ```sh
-   $ git push --set-upstream origin nnikitos95/master
+   $ git push --set-upstream origin Apryakhin/master
    ```
    
 3. Чекаут с вашей мастер-ветки:
 
     ```sh
-    $ git checkout -b nnikitos95/hw0-0
+    $ git checkout -b Apryakhin/hw0
     ```
 4. После того, как выполнили дз, пушим
    
    ```sh
-   $ git push --set-upstream origin nnikitos95/hw0-0
+   $ git push --set-upstream origin Apryakhin/hw0
    ```
-5. Создаем pull-request в вашу мастер-ветку и назначаем проверяющего
+5. Создаем pull-request в вашу мастер-ветку
